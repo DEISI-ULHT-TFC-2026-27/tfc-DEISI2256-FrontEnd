@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Utilizadores e perfis · TFC DEISI (mockup)</title>
+  <link rel="stylesheet" href="css/mockups.css">
+  <script src="js/tema.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+  <p class="aviso-mockup">Mockup estático: os dados são fictícios e os botões não gravam nada.</p>
+  <header class="cabecalho">
+    <div class="cabecalho-interior">
+      <a class="marca" href="index.html">TFC DEISI</a>
+      <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="coordenacao-temas.html">Temas e atribuições</a></li>
+        <li><a href="docente-proposta.html">Nova proposta</a></li>
+        <li><a href="coordenacao-ano.html" aria-current="page">Configuração</a></li>
+      </ul>
+      </nav>
+      <span class="utilizador">Coordenação de TFC</span>
+      <button type="button" id="mudar-tema" class="botao secundario pequeno" aria-pressed="false">Modo escuro</button>
+    </div>
+  </header>
+  <main id="conteudo" class="pagina">
+    <nav aria-label="Configuração">
+      <ul class="separadores">
+        <li><a href="coordenacao-ano.html">Ano letivo e calendário</a></li>
+        <li><a href="coordenacao-cursos.html">Cursos</a></li>
+        <li><a href="coordenacao-utilizadores.html" aria-current="page">Utilizadores</a></li>
+        <li><a href="coordenacao-importacao.html">Importação</a></li>
+      </ul>
+    </nav>
+    <div class="topo">
+      <div>
+        <h1>Utilizadores e perfis</h1>
+        <p class="sub">2026/27 · 152 alunos inscritos no TFC, 38 docentes e 9 entidades externas.</p>
+      </div>
+      <div class="acoes">
+        <a class="botao secundario" href="coordenacao-importacao.html">Importar da plataforma atual</a>
+        <button type="button" class="botao">Novo utilizador</button>
+      </div>
+    </div>
+    <form class="filtros" aria-label="Filtrar">
+      <div class="campo"><label for="u-pesq">Nome ou número</label><input id="u-pesq" placeholder="por exemplo, a22500101"></div>
+      <div class="campo"><label for="u-perfil">Perfil</label><select id="u-perfil"><option>Todos</option><option>Aluno</option><option>Docente</option><option>Entidade externa</option><option>Coordenação</option></select></div>
+      <div class="campo"><label for="u-curso">Curso</label><select id="u-curso"><option>Todos</option><option>LEI</option><option>LIG</option><option>LCD</option></select></div>
+      <div class="campo"><label for="u-est">Estado</label><select id="u-est"><option>Todos</option><option>Elegível</option><option>Não elegível</option><option>Ativo</option><option>Inativo</option></select></div>
+    </form>
+    <div class="tabela-envolve">
+    <table>
+      <caption>8 de 199 utilizadores</caption>
+      <thead><tr><th scope="col">Nome</th><th scope="col">Número</th><th scope="col">Perfil</th><th scope="col">Curso</th><th scope="col" class="numero">ECTS</th><th scope="col">Estado</th><th scope="col">Ações</th></tr></thead>
+      <tbody>
+          <tr>
+            <th scope="row">Joana Silva</th><td>a22500101</td><td>Aluno</td><td>LEI</td><td class="numero">132</td>
+            <td><span class="estado ok">Aluno · elegível</span></td>
+            <td><button type="button" class="botao secundario pequeno" aria-label="Editar Joana Silva">Editar</button></td>
+          </tr>
+          <tr>
+            <th scope="row">Tiago Rocha</th><td>a22500102</td><td>Aluno</td><td>LEI</td><td class="numero">126</td>
+            <td><span class="estado ok">Aluno · elegível</span></td>
+            <td><button type="button" class="botao secundario pequeno" aria-label="Editar Tiago Rocha">Editar</button></td>
+          </tr>
+          <tr>
+            <th scope="row">Rita Gomes</th><td>a22500117</td><td>Aluno</td><td>LIG</td><td class="numero">118</td>
+            <td><span class="estado ok">Aluno · elegível</span></td>
+            <td><button type="button" class="botao secundario pequeno" aria-label="Editar Rita Gomes">Editar</button></td>
+          </tr>
+          <tr>
+            <th scope="row">Miguel Sousa</th><td>a22500140</td><td>Aluno</td><td>LEI</td><td class="numero">85</td>
+            <td><span class="estado pendente">Aluno · não elegível (menos de 90 ECTS)</span></td>
+            <td><button type="button" class="botao secundario pequeno" aria-label="Editar Miguel Sousa">Editar</button></td>
+          </tr>
+          <tr>
+            <th scope="row">Prof.ª Ana Costa</th><td>p0412</td><td>Docente</td><td>—</td><td class="numero">—</td>
+            <td><span class="estado ok">Docente · ativo</span></td>
+            <td><button type="button" class="botao secundario pequeno" aria-label="Editar Prof.ª Ana Costa">Editar</button></td>
+          </tr>
+          <tr>
+            <th scope="row">Prof. Pedro Martins</th><td>p0377</td><td>Docente</td><td>—</td><td class="numero">—</td>
+            <td><span class="estado ok">Docente · ativo</span></td>
+            <td><button type="button" class="botao secundario pequeno" aria-label="Editar Prof. Pedro Martins">Editar</button></td>
+          </tr>
+          <tr>
+            <th scope="row">Prof. Rui Ferreira</th><td>p0210</td><td>Docente</td><td>—</td><td class="numero">—</td>
+            <td><span class="estado neutro">Docente · inativo, mantém o histórico</span></td>
+            <td><button type="button" class="botao secundario pequeno" aria-label="Editar Prof. Rui Ferreira">Editar</button></td>
+          </tr>
+          <tr>
+            <th scope="row">Empresa XPTO, Lda.</th><td>ext-0031</td><td>Entidade externa</td><td>—</td><td class="numero">—</td>
+            <td><span class="estado ok">Entidade externa · ativa</span></td>
+            <td><button type="button" class="botao secundario pequeno" aria-label="Editar Empresa XPTO, Lda.">Editar</button></td>
+          </tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="seccao ajuda">Os alunos com menos de 90 ECTS na data de referência ficam não elegíveis para candidaturas (CT-01.2.1). Os docentes inativos deixam de aparecer nas listas de orientadores e jurados, mas mantêm os TFC de anos anteriores (CT-01.2.2). Quando um utilizador aparece duas vezes, os registos são fundidos.</p>
+  </main>
+</body>
+</html>

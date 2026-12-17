@@ -198,3 +198,19 @@ tr.selecionado { background: var(--sucesso-clara); }
 .tema-corpo { padding: 0.5rem 1.25rem 1rem; }
 .candidatura { border-top: 1px dashed var(--linha); padding-top: 0.75rem; }
 .lista > li, .tema, .tema-corpo { min-width: 0; }
+
+
+/* ---------- Separadores (páginas da Configuração) ---------- */
+.separadores { display: flex; flex-wrap: wrap; gap: 0.25rem; list-style: none; margin: 0 0 1.25rem; padding: 0; border-bottom: 1px solid var(--linha); }
+.separadores a { display: inline-block; padding: 0.45rem 0.9rem; color: var(--texto-suave); text-decoration: none; border-bottom: 3px solid transparent; }
+.separadores a:hover { color: var(--texto); }
+.separadores a[aria-current="page"] { color: var(--primaria); font-weight: 600; border-bottom-color: var(--primaria); }
+
+/* ---------- Mensagem de erro (sempre com a palavra «Erro», nunca só cor) ---------- */
+.mensagem.erro { border-color: var(--erro); background: var(--erro-clara); }
+
+/* ---------- Passos numerados (importação) ---------- */
+h3 { font-size: var(--tamanho-base); margin: 0 0 0.5rem; }
+.passos { list-style: none; counter-reset: passo; margin: 0; padding: 0; display: grid; gap: var(--espaco); }
+.passos > li { counter-increment: passo; min-width: 0; }
+.passos h2::before { content: counter(passo) ". "; color: var(--primaria); }

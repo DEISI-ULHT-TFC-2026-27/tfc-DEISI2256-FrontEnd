@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cursos e grupos de cursos · TFC DEISI (mockup)</title>
+  <link rel="stylesheet" href="css/mockups.css">
+  <script src="js/tema.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+  <p class="aviso-mockup">Mockup estático: os dados são fictícios e os botões não gravam nada.</p>
+  <header class="cabecalho">
+    <div class="cabecalho-interior">
+      <a class="marca" href="index.html">TFC DEISI</a>
+      <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="coordenacao-temas.html">Temas e atribuições</a></li>
+        <li><a href="docente-proposta.html">Nova proposta</a></li>
+        <li><a href="coordenacao-ano.html" aria-current="page">Configuração</a></li>
+      </ul>
+      </nav>
+      <span class="utilizador">Coordenação de TFC</span>
+      <button type="button" id="mudar-tema" class="botao secundario pequeno" aria-pressed="false">Modo escuro</button>
+    </div>
+  </header>
+  <main id="conteudo" class="pagina">
+    <nav aria-label="Configuração">
+      <ul class="separadores">
+        <li><a href="coordenacao-ano.html">Ano letivo e calendário</a></li>
+        <li><a href="coordenacao-cursos.html" aria-current="page">Cursos</a></li>
+        <li><a href="coordenacao-utilizadores.html">Utilizadores</a></li>
+        <li><a href="coordenacao-importacao.html">Importação</a></li>
+      </ul>
+    </nav>
+    <div class="topo">
+      <div>
+        <h1>Cursos e grupos de cursos</h1>
+        <p class="sub">Os cursos e grupos ativos aparecem como opções no formulário de proposta e no perfil do candidato.</p>
+      </div>
+    </div>
+
+    <section class="cartao" aria-labelledby="t-cursos">
+      <h2 id="t-cursos">Cursos</h2>
+      <div class="tabela-envolve">
+      <table>
+        <thead><tr><th scope="col">Curso</th><th scope="col">Grupos</th><th scope="col" class="numero">Propostas</th><th scope="col">Estado</th><th scope="col">Ações</th></tr></thead>
+        <tbody>
+          <tr>
+            <th scope="row"><span class="codigo">LEI</span>Licenciatura em Engenharia Informática</th>
+            <td>LEI + LIG · Todas as licenciaturas</td><td class="numero">14</td><td><span class="estado ok">Ativo</span></td>
+            <td><div class="acoes"><button type="button" class="botao secundario pequeno" aria-label="Editar LEI">Editar</button><button type="button" class="botao perigo pequeno" aria-label="Desativar LEI">Desativar</button></div></td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="codigo">LIG</span>Licenciatura em Informática de Gestão</th>
+            <td>LEI + LIG · Todas as licenciaturas</td><td class="numero">6</td><td><span class="estado ok">Ativo</span></td>
+            <td><div class="acoes"><button type="button" class="botao secundario pequeno" aria-label="Editar LIG">Editar</button><button type="button" class="botao perigo pequeno" aria-label="Desativar LIG">Desativar</button></div></td>
+          </tr>
+          <tr>
+            <th scope="row"><span class="codigo">LCD</span>Licenciatura em Ciência de Dados</th>
+            <td>Todas as licenciaturas</td><td class="numero">3</td><td><span class="estado neutro">Inativo · fica nas propostas antigas</span></td>
+            <td><div class="acoes"><button type="button" class="botao secundario pequeno" aria-label="Editar LCD">Editar</button><button type="button" class="botao secundario pequeno" aria-label="Reativar LCD">Reativar</button></div></td>
+          </tr>
+        </tbody>
+      </table>
+      </div>
+      <details class="tema seccao">
+        <summary><span class="tema-titulo">Novo curso</span><span class="ver"><span class="ver-abrir">Abrir</span><span class="ver-fechar">Fechar</span></span></summary>
+        <div class="tema-corpo">
+          <form class="filtros">
+            <div class="campo"><label for="c-cod">Código</label><input id="c-cod" placeholder="por exemplo, LCMA"></div>
+            <div class="campo"><label for="c-nome">Nome</label><input id="c-nome" placeholder="Nome do curso"></div>
+            <div class="campo"><label for="c-grupo">Grupo</label><select id="c-grupo"><option>Sem grupo</option><option>LEI + LIG</option><option>Todas as licenciaturas</option></select></div>
+          </form>
+          <button type="button" class="botao">Guardar curso</button>
+          <p class="ajuda">O código tem de ser único.</p>
+        </div>
+      </details>
+    </section>
+
+    <section class="cartao seccao" aria-labelledby="t-grupos">
+      <h2 id="t-grupos">Grupos de cursos</h2>
+      <p class="ajuda">Um grupo evita escolher os cursos um a um numa proposta para vários cursos.</p>
+      <div class="tabela-envolve">
+      <table>
+        <thead><tr><th scope="col">Grupo</th><th scope="col">Cursos</th><th scope="col">Estado</th><th scope="col">Ações</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">LEI + LIG</th><td>LEI, LIG</td><td><span class="estado ok">Ativo</span></td><td><button type="button" class="botao secundario pequeno" aria-label="Editar o grupo LEI + LIG">Editar</button></td></tr>
+          <tr><th scope="row">Todas as licenciaturas</th><td>LEI, LIG, LCD <span class="ajuda">(LCD inativo)</span></td><td><span class="estado ok">Ativo</span></td><td><button type="button" class="botao secundario pequeno" aria-label="Editar o grupo Todas as licenciaturas">Editar</button></td></tr>
+        </tbody>
+      </table>
+      </div>
+    </section>
+    <p class="seccao ajuda">Um curso desativado (por exemplo, LCD) deixa de poder ser escolhido em propostas novas, mas mantém-se nas propostas antigas (CT-01.3.1).</p>
+  </main>
+</body>
+</html>

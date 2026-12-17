@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ano letivo e calendário · TFC DEISI (mockup)</title>
+  <link rel="stylesheet" href="css/mockups.css">
+  <script src="js/tema.js"></script>
+</head>
+<body>
+  <a class="saltar" href="#conteudo">Saltar para o conteúdo</a>
+  <p class="aviso-mockup">Mockup estático: os dados são fictícios e os botões não gravam nada.</p>
+  <header class="cabecalho">
+    <div class="cabecalho-interior">
+      <a class="marca" href="index.html">TFC DEISI</a>
+      <nav aria-label="Menu principal">
+      <ul class="menu">
+        <li><a href="coordenacao-temas.html">Temas e atribuições</a></li>
+        <li><a href="docente-proposta.html">Nova proposta</a></li>
+        <li><a href="coordenacao-ano.html" aria-current="page">Configuração</a></li>
+      </ul>
+      </nav>
+      <span class="utilizador">Coordenação de TFC</span>
+      <button type="button" id="mudar-tema" class="botao secundario pequeno" aria-pressed="false">Modo escuro</button>
+    </div>
+  </header>
+  <main id="conteudo" class="pagina">
+    <nav aria-label="Configuração">
+      <ul class="separadores">
+        <li><a href="coordenacao-ano.html" aria-current="page">Ano letivo e calendário</a></li>
+        <li><a href="coordenacao-cursos.html">Cursos</a></li>
+        <li><a href="coordenacao-utilizadores.html">Utilizadores</a></li>
+        <li><a href="coordenacao-importacao.html">Importação</a></li>
+      </ul>
+    </nav>
+    <div class="topo">
+      <div>
+        <h1>Ano letivo 2026/27</h1>
+        <p class="sub"><span class="estado ok">Ano aberto</span> · calendário publicado a 01/09/2026 · última alteração por Coordenação de TFC</p>
+      </div>
+      <div class="acoes">
+        <button type="button" class="botao secundario">Guardar rascunho</button>
+        <button type="button" class="botao">Publicar calendário</button>
+      </div>
+    </div>
+    <div class="mensagem">Cada funcionalidade só está disponível dentro da sua fase. Por exemplo, fora da fase de candidaturas, os alunos não se podem candidatar. As datas são verificadas pela plataforma antes de publicar.</div>
+
+    <section class="cartao" aria-labelledby="t-param">
+      <h2 id="t-param">Regras do ano</h2>
+      <p class="ajuda">Valores do regulamento de 2026/27, que a coordenação pode mudar de ano para ano.</p>
+      <form class="filtros">
+        <div class="campo"><label for="p-ects">ECTS mínimos para candidatura</label><input type="number" id="p-ects" value="90" min="0"></div>
+        <div class="campo"><label for="p-ref">Data de referência dos ECTS</label><input type="date" id="p-ref" value="2026-10-04"></div>
+        <div class="campo"><label for="p-min">Mínimo de candidaturas</label><input type="number" id="p-min" value="3" min="1"></div>
+        <div class="campo"><label for="p-max">Máximo de candidaturas</label><input type="number" id="p-max" value="6" min="1"></div>
+        <div class="campo"><label for="p-ori">Orientações sugeridas por docente</label><input type="number" id="p-ori" value="5" min="1"></div>
+        <div class="campo"><label for="p-rel">Dias para o orientador validar o relatório</label><input type="number" id="p-rel" value="7" min="1"></div>
+      </form>
+    </section>
+
+    <section class="cartao seccao" aria-labelledby="t-fases">
+      <h2 id="t-fases">Fases do ano</h2>
+      <form>
+        <div class="tabela-envolve">
+        <table>
+          <thead><tr><th scope="col">Fase</th><th scope="col">Início</th><th scope="col">Fim</th><th scope="col">Estado</th></tr></thead>
+          <tbody>
+          <tr>
+            <th scope="row">Propostas de docentes, departamentos e empresas</th>
+            <td><label class="so-leitor" for="f1-ini">Início de Propostas de docentes, departamentos e empresas</label><input type="date" id="f1-ini" value="2026-09-01"></td>
+            <td><label class="so-leitor" for="f1-fim">Fim de Propostas de docentes, departamentos e empresas</label><input type="date" id="f1-fim" value="2026-09-30"></td>
+            <td><span class="estado neutro">Terminada</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Propostas de alunos</th>
+            <td><label class="so-leitor" for="f2-ini">Início de Propostas de alunos</label><input type="date" id="f2-ini" value="2026-09-10"></td>
+            <td><label class="so-leitor" for="f2-fim">Fim de Propostas de alunos</label><input type="date" id="f2-fim" value="2026-09-27"></td>
+            <td><span class="estado neutro">Terminada</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Validação das propostas de alunos</th>
+            <td><label class="so-leitor" for="f3-ini">Início de Validação das propostas de alunos</label><input type="date" id="f3-ini" value="2026-09-11"></td>
+            <td><label class="so-leitor" for="f3-fim">Fim de Validação das propostas de alunos</label><input type="date" id="f3-fim" value="2026-09-30"></td>
+            <td><span class="estado neutro">Terminada</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Candidaturas</th>
+            <td><label class="so-leitor" for="f4-ini">Início de Candidaturas</label><input type="date" id="f4-ini" value="2026-09-09"></td>
+            <td><label class="so-leitor" for="f4-fim">Fim de Candidaturas</label><input type="date" id="f4-fim" value="2026-10-04"></td>
+            <td><span class="estado neutro">Terminada</span></td>
+          </tr>
+          <tr>
+            <th scope="row">Lista final de atribuídos</th>
+            <td><label class="so-leitor" for="f5-ini">Início de Lista final de atribuídos</label><input type="date" id="f5-ini" value="2026-10-05"></td>
+            <td><label class="so-leitor" for="f5-fim">Fim de Lista final de atribuídos</label><input type="date" id="f5-fim" value="2026-10-05"></td>
+            <td><span class="estado neutro">Terminada</span></td>
+          </tr>
+          </tbody>
+        </table>
+        </div>
+      </form>
+      <div class="mensagem aviso seccao">Alterar uma fase que já tem submissões pede confirmação, e a alteração fica registada com a data e o utilizador.</div>
+      <p class="ajuda">As entregas, as avaliações e as defesas (13/12, 04/04 e 04/06) são momentos de avaliação: definem-se em «Avaliação», no módulo 2.</p>
+    </section>
+
+    <section class="cartao seccao" aria-labelledby="t-erro">
+      <h2 id="t-erro">Exemplo: datas incoerentes</h2>
+      <p class="ajuda">O que a coordenação vê se tentar publicar uma fase que acaba antes de começar (CT-01.1.2).</p>
+      <div class="mensagem erro" role="alert"><strong>Erro:</strong> o calendário não foi publicado. Na fase «Propostas de alunos», o fim (01/09/2026) é anterior ao início (30/09/2026).</div>
+    </section>
+  </main>
+</body>
+</html>
