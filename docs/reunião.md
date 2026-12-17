@@ -57,6 +57,7 @@ Planeamento, registo de atividades e notas das reuniões do TFC.
 | 06/12/2026 | Envio do relatório da 1.ª entrega ao orientador |
 | 08/12/2026 | Alterações aos casos de uso adiadas para depois da 1.ª entrega |
 | 10/12/2026 | Relatório revisto com o feedback do orientador; documentação mantida no repositório público |
+| 16/12/2026 | Mockups do módulo 1 (configuração do ano letivo, cursos, utilizadores e importação), verificados com o axe-core |
 
 ---
 
